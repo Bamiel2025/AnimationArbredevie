@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>L'arbre de la vie — version 3, cycle 4</title>
+<style>
+:root{--bg:#07080b;--ink:#f0e9dd;--dim:#a89c8b;--faint:#6f6558;--gold:#e8b267;--gold-hi:#ffd79a;--blue:#8cc6ff;--line:rgba(232,178,103,.20);--surface:rgba(20,17,14,.62)}
+*{margin:0;padding:0;box-sizing:border-box}
+body{min-height:100%;background:radial-gradient(900px 520px at 76% 8%,rgba(232,178,103,.10),transparent 62%),radial-gradient(1400px 900px at 50% 40%,#0d0c10 0%,#08080b 62%,#050507 100%);color:var(--ink);font-family:"Segoe UI",Inter,-apple-system,BlinkMacSystemFont,Arial,sans-serif;-webkit-font-smoothing:antialiased;padding:clamp(16px,3vw,40px)}
+.wrap{max-width:1320px;margin:0 auto;display:flex;gap:clamp(24px,3.2vw,56px);align-items:flex-start;justify-content:center}
+.player{position:relative;flex:0 0 auto;height:min(calc(100dvh - clamp(24px,5vw,72px)),1080px);aspect-ratio:9/16;border-radius:22px;overflow:hidden;border:1px solid var(--line);background:#000;box-shadow:0 40px 90px -30px rgba(0,0,0,.9)}
+.player video{display:block;width:100%;height:100%;object-fit:cover}
+.side{flex:1 1 auto;min-width:0;max-width:clamp(280px,26vw,370px)}
+.eyebrow{font-size:11px;letter-spacing:.26em;text-transform:uppercase;color:var(--gold);opacity:.85}
+h1{font-size:clamp(26px,2.2vw,34px);line-height:1.06;margin:12px 0 0}
+h1 em{font-style:normal;color:var(--gold-hi)}
+.lede{margin-top:16px;font-size:15px;line-height:1.65;color:var(--dim)}
+.lede b{color:var(--ink)}
+.chiffres{margin-top:12px;font-size:12.5px;line-height:1.7;color:var(--faint)}
+.chiffres b{color:var(--gold-hi);font-weight:600;font-variant-numeric:tabular-nums}
+.card{margin-top:22px;border:1px solid var(--line);border-radius:14px;padding:16px;background:var(--surface)}
+.card h2{font-size:11px;letter-spacing:.22em;text-transform:uppercase;color:var(--faint);margin-bottom:10px}
+.card li{list-style:none;font-size:13.5px;line-height:1.5;color:var(--dim);padding:5px 0;border-bottom:1px dashed rgba(232,178,103,.10)}
+.card li:last-child{border-bottom:0}.card b{color:var(--ink)}.human{color:var(--blue)!important;font-weight:600}
+.pct{float:right;color:var(--gold);font-variant-numeric:tabular-nums;font-weight:600}
+.indicateur{display:inline-block;width:9px;height:9px;border-radius:50%;background:#ff980b;margin-right:6px;box-shadow:0 0 8px -1px #ff980b}
+@media(max-width:860px){.wrap{flex-direction:column;align-items:center}.player{height:auto;width:min(100%,460px);aspect-ratio:9/16}.side{width:min(100%,460px);max-width:none}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="player"><video src="arbre_de_la_vie_v3.mp4" poster="affiche_v3.png" autoplay muted loop playsinline controls></video></div>
+  <div class="side">
+    <div class="eyebrow">Animation pédagogique · 34 s · 1080 × 1920</div>
+    <h1>L'arbre du vivant<br><em>une feuille bleue</em></h1>
+    <p class="lede">D'abord les grands groupes clignotent sur la roue entière : <b>métazoaires, végétaux, bactéries, archées</b>. Puis le film plonge sans couper jusqu'à <b>Homo sapiens</b> et se termine par la liste des homininés, avec <b>la feuille Homo sapiens qui clignote sur l'arbre</b>.</p>
+    <p class="chiffres"><b>2 385 874</b> espèces au total · <b>1 490 245</b> métazoaires · <b>1 186 206</b> arthropodes · <b>432 333</b> végétaux · <b>116 427</b> bactéries · <b>90 938</b> vertébrés · <b>9 328</b> mammifères · <b>2 079</b> archées</p>
+    <div class="card">
+      <h2>Les groupes présentés</h2>
+      <ul>
+        <li>La vie <span class="pct">2 385 874 · 100 %</span></li>
+        <li>Métazoaires <span class="pct">1 490 245 · 62,5 %</span></li>
+        <li><span class="indicateur"></span>Arthropodes <span class="pct">1 186 206 · 49,7 %</span></li>
+        <li>Végétaux <span class="pct">432 333 · 18,1 %</span></li>
+        <li>Bactéries <span class="pct">116 427 · 4,9 %</span></li>
+        <li>Vertébrés <span class="pct">90 938 · 3,8 %</span></li>
+        <li>Mammifères <span class="pct">9 328 · 0,4 %</span></li>
+        <li>Archées <span class="pct">2 079 · 0,1 %</span></li>
+      </ul>
+    </div>
+  </div>
+</div>
+</body>
+</html>
